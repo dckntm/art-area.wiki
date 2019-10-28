@@ -6,11 +6,11 @@ We happy to see you on our documentation page. currently it is used as a storage
 
 #### API
 
-#### Web Client
-
 - [REST API with MongoDB and F# on .NET Core](https://medium.com/@leocavalcante/rest-api-with-mongodb-and-f-on-net-core-605a2336f264)
 - [Building a RESTful WebApi with F# and NetCore](https://nicolaiarocci.com/building-a-restful-webapi-with-fsharp-and-netcore/)
 - [Build your first Web API with F#, Giraffe and host it on Azure Cloud](https://koukia.ca/build-your-first-web-api-with-f-giraffe-and-host-it-on-azure-cloud-1d9dc07dc248)
+
+#### Web Client
 
 #### Desktop Client
 

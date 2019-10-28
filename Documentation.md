@@ -4,17 +4,20 @@ We happy to see you on our documentation page. currently it is used as a storage
 
 ### Links
 
-#### C#
+#### API
 
-#### F#
+#### Web Client
 
-#### JavaScript/TypeScript
+- [REST API with MongoDB and F# on .NET Core](https://medium.com/@leocavalcante/rest-api-with-mongodb-and-f-on-net-core-605a2336f264)
+- [Building a RESTful WebApi with F# and NetCore](https://nicolaiarocci.com/building-a-restful-webapi-with-fsharp-and-netcore/)
+- [Build your first Web API with F#, Giraffe and host it on Azure Cloud](https://koukia.ca/build-your-first-web-api-with-f-giraffe-and-host-it-on-azure-cloud-1d9dc07dc248)
 
-#### ASP.NET
+#### Desktop Client
 
-#### WPF
+#### Editors (VS Code, Docker, VS, GitHub, GitHub Desktop, Fork, etc.)
 
-#### VS Code
 - Visual Studio Code productivity features ([rus](https://techrocks.ru/2018/11/27/vscode-productivity-features/)/[eng](https://dev.to/codevault/visual-studio-code-productivity-series---intro-27hp))
+
 - 10 essential extensions for VS Code ([rus](https://techrocks.ru/2018/04/25/10-essential-vs-code-extensions/)/[eng](https://dev.to/fbnlsr/10-essential-extensions-for-vscode-174i))
+
 - Here are some super secret VS Code hacks to boost your productivity ([rus](https://techrocks.ru/2019/09/17/rare-and-useful-vs-code-hacks/)/[eng](https://www.freecodecamp.org/news/here-are-some-super-secret-vs-code-hacks-to-boost-your-productivity-20d30197ac76/))

@@ -1,1 +1,28 @@
-Welcome to the art-area wiki!
+## Welcome!
+
+We happy to see you on our documentation page. currently it is used as a storage for different data we use during development and some pre-task research, explanation, etc. In this specific file you will find different useful links on different useful topics:
+
+### Links
+
+#### API
+
+- [REST API with MongoDB and F# on .NET Core](https://medium.com/@leocavalcante/rest-api-with-mongodb-and-f-on-net-core-605a2336f264)
+- [Building a RESTful WebApi with F# and NetCore](https://nicolaiarocci.com/building-a-restful-webapi-with-fsharp-and-netcore/)
+- [Build your first Web API with F#, Giraffe and host it on Azure Cloud](https://koukia.ca/build-your-first-web-api-with-f-giraffe-and-host-it-on-azure-cloud-1d9dc07dc248)
+
+#### Web Client
+
+- [Tutorial: Create a web API with ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-web-api?view=aspnetcore-3.0&tabs=visual-studio)
+
+#### Desktop Client
+
+- [Creating Desktop Client for Web API](https://metanit.com/sharp/aspnet_webapi/5.3.php)
+
+#### Editors (VS Code, Docker, VS, GitHub, GitHub Desktop, Fork, etc.)
+
+- Visual Studio Code productivity features ([rus](https://techrocks.ru/2018/11/27/vscode-productivity-features/)/[eng](https://dev.to/codevault/visual-studio-code-productivity-series---intro-27hp))
+
+- 10 essential extensions for VS Code ([rus](https://techrocks.ru/2018/04/25/10-essential-vs-code-extensions/)/[eng](https://dev.to/fbnlsr/10-essential-extensions-for-vscode-174i))
+
+- Here are some super secret VS Code hacks to boost your productivity ([rus](https://techrocks.ru/2019/09/17/rare-and-useful-vs-code-hacks/)/[eng](https://www.freecodecamp.org/news/here-are-some-super-secret-vs-code-hacks-to-boost-your-productivity-20d30197ac76/))
+

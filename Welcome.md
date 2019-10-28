@@ -12,7 +12,11 @@ We happy to see you on our documentation page. currently it is used as a storage
 
 #### Web Client
 
+- [Tutorial: Create a web API with ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-web-api?view=aspnetcore-3.0&tabs=visual-studio)
+
 #### Desktop Client
+
+- [Creating Desktop Client for Web API](https://metanit.com/sharp/aspnet_webapi/5.3.php)
 
 #### Editors (VS Code, Docker, VS, GitHub, GitHub Desktop, Fork, etc.)
 

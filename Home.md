@@ -15,6 +15,7 @@ We happy to see you on our documentation page. currently it is used as a storage
 - [Tutorial: Create a web API with ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-web-api?view=aspnetcore-3.0&tabs=visual-studio)
 - [Metanit: Angular (rus)](https://metanit.com/web/angular2/) 
 - [Metanit: TypeScript (rus)](https://metanit.com/web/typescript/) 
+- [Create Angular 8 Application With ASP.NET Core 3.0](https://www.c-sharpcorner.com/article/create-angular-8-application-with-asp-net-core-3-0/)
 
 #### Desktop Client
 

@@ -29,3 +29,7 @@ We happy to see you on our documentation page. currently it is used as a storage
 - 10 essential extensions for VS Code ([rus](https://techrocks.ru/2018/04/25/10-essential-vs-code-extensions/)/[eng](https://dev.to/fbnlsr/10-essential-extensions-for-vscode-174i))
 - Here are some super secret VS Code hacks to boost your productivity ([rus](https://techrocks.ru/2019/09/17/rare-and-useful-vs-code-hacks/)/[eng](https://www.freecodecamp.org/news/here-are-some-super-secret-vs-code-hacks-to-boost-your-productivity-20d30197ac76/))
 
+#### General
+
+- [Using .NET Generics with a type derived at runtime](https://www.thereformedprogrammer.net/using-net-generics-with-a-type-derived-at-runtime/)
+

@@ -32,6 +32,7 @@ We happy to see you on our documentation page. currently it is used as a storage
 - Here are some super secret VS Code hacks to boost your productivity ([rus](https://techrocks.ru/2019/09/17/rare-and-useful-vs-code-hacks/)/[eng](https://www.freecodecamp.org/news/here-are-some-super-secret-vs-code-hacks-to-boost-your-productivity-20d30197ac76/))
 - [MongoDB x Docker x .NET](https://medium.com/@kristaps.strals/docker-mongodb-net-core-a-good-time-e21f1acb4b7b)
 - [Sample project with docker-compose for MongoDB & dotnet web api](https://github.com/hypnospinner/docker-web-sample)
+- [Deploying Angular ASP.NET Core app with Docker](https://medium.com/@ali.bahrami/deploy-an-angular-asp-net-core-webapi-on-docker-ab3546a06803)
 
 #### General
 

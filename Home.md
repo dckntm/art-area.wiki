@@ -19,6 +19,7 @@ We happy to see you on our documentation page. currently it is used as a storage
 - [Create Angular 8 Application With ASP.NET Core 3.0](https://www.c-sharpcorner.com/article/create-angular-8-application-with-asp-net-core-3-0/)
 - [ASP.NET Core CORS](https://code-maze.com/enabling-cors-in-asp-net-core/)
 - [ASP.NET Core JWT](https://code-maze.com/authentication-aspnetcore-jwt-1/)
+- [Markdown to Html](https://markrabey.com/2019/05/31/angular-markdown-pipe/)
 
 #### Desktop Client
 

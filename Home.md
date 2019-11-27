@@ -20,6 +20,7 @@ We happy to see you on our documentation page. currently it is used as a storage
 - [ASP.NET Core CORS](https://code-maze.com/enabling-cors-in-asp-net-core/)
 - [ASP.NET Core JWT](https://code-maze.com/authentication-aspnetcore-jwt-1/)
 - [Markdown to Html](https://markrabey.com/2019/05/31/angular-markdown-pipe/)
+- [ Markdown to HTML 2](https://blog.zverit.com/frontend/2018/09/29/markdown-render-in-angular/)
 
 #### Desktop Client
 

@@ -1,5 +1,7 @@
 Навигация по страницам:
 
+![image](https://user-images.githubusercontent.com/40162026/69880664-7428ae80-12c2-11ea-9691-e2438f74df7f.png)
+
 - `/:username` - страница пользователя с именем (id:Username) - username 
 - `/login` - странциа логина
 - `/register` - страница регистрации

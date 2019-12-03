@@ -10,6 +10,7 @@ We happy to see you on our documentation page. currently it is used as a storage
 - [Building a RESTful WebApi with F# and NetCore](https://nicolaiarocci.com/building-a-restful-webapi-with-fsharp-and-netcore/)
 - [Build your first Web API with F#, Giraffe and host it on Azure Cloud](https://koukia.ca/build-your-first-web-api-with-f-giraffe-and-host-it-on-azure-cloud-1d9dc07dc248)
 - [Giraffe Documentation](https://github.com/giraffe-fsharp/Giraffe/blob/master/DOCUMENTATION.md#fundamentals)
+- [JWT Giraffe sample app](https://github.com/giraffe-fsharp/Giraffe/tree/master/samples/JwtApp)
 
 #### Web Client
 

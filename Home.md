@@ -30,6 +30,7 @@ We happy to see you on our documentation page. currently it is used as a storage
 
 - [Creating Desktop Client for Web API](https://metanit.com/sharp/aspnet_webapi/5.3.php)
 - [Using Autofac DI with WPF MVVM](https://stackoverflow.com/questions/43689124/adding-autofac-to-wpf-mvvm-application)
+- [Navigation with Claliburn.Micro](https://stackoverflow.com/questions/30237671/wpf-caliburn-micro-best-way-to-navigate-in-singe-window-application)
 
 #### Editors (VS Code, Docker, VS, GitHub, GitHub Desktop, Fork, etc.)
 
